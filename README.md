@@ -1,12 +1,14 @@
 # Hey, I'm IsDaDev
 
-## Exploring the world of Cybersecurity — with a strong interest in Reverse Engineering and Red-Team techniques. 
+### Exploring the world of Cybersecurity — with a strong interest in Reverse Engineering and Red-Team techniques. 
 
-## Curious about Malware?  
+---
+
+### Curious about Malware?  
 Check out my blog for in-depth analyses:  
 ➡️ [Malware Analysis Posts](https://www.isdadev.at/archive/?tag=Malware)
 
-## New to the field?  
+### New to the field?  
 Start with this beginner-friendly roadmap:  
 ➡️ [What You Should Learn First](https://www.isdadev.at/posts/getting-started/)
 
