@@ -6,11 +6,11 @@
 
 ### Curious about Malware?  
 Check out my blog for in-depth analyses:  
-➡️ [Malware Analysis Posts](https://www.isdadev.at/archive/?tag=Malware)
+➡️ [Malware Analysis Posts](https://www.isdadev.at/blog)
 
 ### New to the field?  
 Start with this beginner-friendly roadmap:  
-➡️ [What You Should Learn First](https://www.isdadev.at/posts/getting-started/)
+➡️ [What You Should Learn First](https://www.isdadev.at/blog/getting-started/)
 
 # 💻 Tech Stack:
 
