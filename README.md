@@ -1,6 +1,6 @@
-# Hey, I'm IsDaDev
+# Hey, I'm IsDa
 
-### Exploring the world of Cybersecurity — with a strong interest in Reverse Engineering and Red-Team techniques. 
+### Malware Analysis, Reverse Engineering and everything Red-Team is what interests me
 
 ---
 
